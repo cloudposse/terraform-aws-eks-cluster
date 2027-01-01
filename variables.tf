@@ -1,11 +1,3 @@
-# tflint-ignore: terraform_unused_declarations
-variable "region" {
-
-  type        = string
-  description = "OBSOLETE (not needed): AWS Region"
-  default     = null
-}
-
 variable "subnet_ids" {
   type        = list(string)
   description = "A list of subnet IDs to launch the cluster in"
